@@ -1,0 +1,23 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
+
+# Настройки VS Code
+.vscode/
+
+# Временные файлы Windows
+Thumbs.db
+Desktop.ini
+
+# Переменные окружения
+.env
+
+# Крупные наборы данных
+AI_machine_learning/fashion-mnist_train.csv
